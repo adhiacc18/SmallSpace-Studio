@@ -1,0 +1,28 @@
+:root{--paper:#f5f7f4;--ink:#17252a;--pine:#2f5d50;--gold:#f2b134;--line:#cfd8d3;--mute:#52635d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.08rem/1.7 Newsreader,Georgia,serif}
+h1,h2,h3,.brand,nav,.btn{font-family:'Bricolage Grotesque','Trebuchet MS',sans-serif}
+a{color:var(--pine)}a:focus-visible,svg a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+header{display:flex;flex-wrap:wrap;gap:.6rem 1.6rem;align-items:center;justify-content:space-between;padding:1rem 1.2rem;border-bottom:1px solid var(--line)}
+.brand{font-weight:800;font-size:1.25rem;color:var(--ink);text-decoration:none}
+nav a{margin-right:1.1rem;text-decoration:none;color:var(--ink);font-weight:500}nav a:hover{text-decoration:underline}
+main{max-width:46rem;margin:0 auto;padding:2rem 1.2rem 3rem}
+.wide{max-width:64rem}
+h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.08;margin:.2em 0 .4em;letter-spacing:-.02em}
+h2{font-size:1.5rem;margin:2em 0 .4em}h3{margin:1.6em 0 .2em;font-size:1.2rem}
+.hero{display:grid;gap:2rem;align-items:center}@media(min-width:800px){.hero{grid-template-columns:1fr 1fr}}
+.lede{color:var(--mute);font-size:1.2rem;max-width:30rem}
+svg.plan{width:100%;height:auto;max-width:420px}
+.plan .wall{fill:#fff;stroke:var(--ink);stroke-width:4}.plan .z{fill:transparent;stroke:var(--ink);stroke-width:1.5;stroke-dasharray:5 4}
+.plan a:hover .z,.plan a:focus .z{fill:var(--gold);stroke-dasharray:0}
+.plan text{font:600 14px 'Bricolage Grotesque',sans-serif;fill:var(--ink)}.plan .m{fill:var(--mute);font-weight:400}
+.guides{list-style:none;padding:0;margin:1rem 0}.guides li{border-top:1px solid var(--line);padding:1rem 0}
+.guides li:last-child{border-bottom:1px solid var(--line)}.guides a{font:700 1.3rem 'Bricolage Grotesque',sans-serif;color:var(--ink)}
+.guides p{margin:.2rem 0 0;color:var(--mute)}
+.note{background:#fff;border-left:4px solid var(--gold);padding:.7rem 1rem;font-size:.95rem;color:var(--mute)}
+.item{border-top:1px solid var(--line);padding-bottom:.4rem}.item h3{margin-top:1rem}
+.btn{display:inline-block;margin:.2rem 0 .8rem;padding:.35rem .9rem;border:2px solid var(--pine);border-radius:3px;color:var(--pine);text-decoration:none;font-weight:600;font-size:.95rem}
+.btn:hover{background:var(--pine);color:#fff}
+footer{border-top:1px solid var(--line);padding:1.5rem 1.2rem;font-size:.92rem;color:var(--mute);text-align:center}
+footer a{margin:0 .5rem;color:var(--mute)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
